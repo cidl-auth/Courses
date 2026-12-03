@@ -3,5 +3,5 @@ Study material and interactive Python notebooks for university courses. Includes
 
 Each folder corresponds to a specific course
 
-| **[Numerical Analysis](./num_analysis)**
+ **[Numerical Analysis](./num_analysis)**
 | **[Neural Networks - Deep learning](./nn-dl)**
