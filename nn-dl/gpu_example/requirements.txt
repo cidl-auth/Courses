@@ -1,0 +1,9 @@
+# PyTorch builds for CUDA 13.0 (NVIDIA driver 580 or newer).
+# For an older driver, change cu130 to e.g. cu128 or cu126 in the three lines below
+# (see https://pytorch.org/get-started/locally/).
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.12.0+cu130
+torchvision==0.27.0+cu130
+tensorboard==2.21.0
+matplotlib==3.10.9
+nvitop==1.7.2
